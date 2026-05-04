@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G-Mart | Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">G-Mart Admin</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard-admin.html" class="sidebar-link active"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+        <a href="add-product.html" class="sidebar-link"><i class="fa-solid fa-plus"></i>Add Product</a>
+        <a href="manage-products.html" class="sidebar-link"><i class="fa-solid fa-boxes-stacked"></i>Manage Products</a>
+        <a href="orders.html" class="sidebar-link"><i class="fa-solid fa-receipt"></i>Orders</a>
+        <a href="users.html" class="sidebar-link"><i class="fa-solid fa-users"></i>Users</a>
+        <a href="../index.html" class="sidebar-link"><i class="fa-solid fa-arrow-left"></i>Back to Store</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-header">
+        <h1>Admin Dashboard</h1>
+        <p>Overview of products, orders, and users.</p>
+      </header>
+      <div class="admin-cards-grid">
+        <div class="admin-card">
+          <h2>120</h2>
+          <p>Products</p>
+        </div>
+        <div class="admin-card">
+          <h2>58</h2>
+          <p>Orders</p>
+        </div>
+        <div class="admin-card">
+          <h2>842</h2>
+          <p>Users</p>
+        </div>
+        <div class="admin-card">
+          <h2>₹1.2M</h2>
+          <p>Revenue</p>
+        </div>
+      </div>
+      <section class="admin-section">
+        <div class="section-header">
+          <h2>Recent Orders</h2>
+          <a href="orders.html" class="button button-small">View All</a>
+        </div>
+        <div class="table-card">
+          <div class="table-row header-row">
+            <span>Order</span>
+            <span>Customer</span>
+            <span>Status</span>
+            <span>Total</span>
+          </div>
+          <div class="table-row"><span>#GM-1018</span><span>Riya K.</span><span class="status status-success">Delivered</span><span>₹4,999</span></div>
+          <div class="table-row"><span>#GM-1021</span><span>Ajay M.</span><span class="status status-pending">Processing</span><span>₹7,499</span></div>
+          <div class="table-row"><span>#GM-1028</span><span>Neha S.</span><span class="status status-delayed">Shipped</span><span>₹2,199</span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

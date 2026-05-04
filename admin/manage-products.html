@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G-Mart | Manage Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">G-Mart Admin</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard-admin.html" class="sidebar-link"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+        <a href="add-product.html" class="sidebar-link"><i class="fa-solid fa-plus"></i>Add Product</a>
+        <a href="manage-products.html" class="sidebar-link active"><i class="fa-solid fa-boxes-stacked"></i>Manage Products</a>
+        <a href="orders.html" class="sidebar-link"><i class="fa-solid fa-receipt"></i>Orders</a>
+        <a href="users.html" class="sidebar-link"><i class="fa-solid fa-users"></i>Users</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-header">
+        <h1>Manage Products</h1>
+        <p>Edit or remove product listings from the catalog.</p>
+      </header>
+      <section class="admin-section">
+        <div class="table-card">
+          <div class="table-row header-row">
+            <span>Product</span>
+            <span>Category</span>
+            <span>Price</span>
+            <span>Action</span>
+          </div>
+          <div class="table-row"><span>Wireless Headset</span><span>Audio</span><span>₹2,499</span><span><a href="#" class="button button-small button-outline">Edit</a> <a href="#" class="button button-small button-secondary">Delete</a></span></div>
+          <div class="table-row"><span>Smart Watch</span><span>Wearables</span><span>₹3,999</span><span><a href="#" class="button button-small button-outline">Edit</a> <a href="#" class="button button-small button-secondary">Delete</a></span></div>
+          <div class="table-row"><span>Laptop Pro</span><span>Computers</span><span>₹59,999</span><span><a href="#" class="button button-small button-outline">Edit</a> <a href="#" class="button button-small button-secondary">Delete</a></span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

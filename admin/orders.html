@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G-Mart | Orders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">G-Mart Admin</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard-admin.html" class="sidebar-link"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+        <a href="add-product.html" class="sidebar-link"><i class="fa-solid fa-plus"></i>Add Product</a>
+        <a href="manage-products.html" class="sidebar-link"><i class="fa-solid fa-boxes-stacked"></i>Manage Products</a>
+        <a href="orders.html" class="sidebar-link active"><i class="fa-solid fa-receipt"></i>Orders</a>
+        <a href="users.html" class="sidebar-link"><i class="fa-solid fa-users"></i>Users</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-header">
+        <h1>Orders Management</h1>
+        <p>Review and update order statuses.</p>
+      </header>
+      <section class="admin-section">
+        <div class="table-card">
+          <div class="table-row header-row">
+            <span>Order</span>
+            <span>Customer</span>
+            <span>Status</span>
+            <span>Total</span>
+          </div>
+          <div class="table-row"><span>#GM-1030</span><span>Shreya P.</span><span class="status status-success">Delivered</span><span>₹2,199</span></div>
+          <div class="table-row"><span>#GM-1034</span><span>Rahul V.</span><span class="status status-pending">Processing</span><span>₹6,899</span></div>
+          <div class="table-row"><span>#GM-1037</span><span>Anita L.</span><span class="status status-delayed">Shipped</span><span>₹3,499</span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

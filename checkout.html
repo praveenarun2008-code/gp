@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G-Mart | Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">G-Mart</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="button button-outline">Login</a>
+        <a href="admin/admin-login.html" class="button button-secondary">Admin</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section checkout-page">
+    <div class="page-header">
+      <div>
+        <h1>Checkout</h1>
+        <p>Enter shipping details and payment information.</p>
+      </div>
+    </div>
+    <div class="checkout-grid">
+      <form class="card checkout-form">
+        <h2>Shipping Details</h2>
+        <label>
+          Full Name
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Address
+          <input type="text" placeholder="Street address" required>
+        </label>
+        <label>
+          City
+          <input type="text" placeholder="City" required>
+        </label>
+        <label>
+          Postal Code
+          <input type="text" placeholder="Postal code" required>
+        </label>
+        <h2>Payment</h2>
+        <label>
+          Card Number
+          <input type="text" placeholder="1234 5678 9012 3456" required>
+        </label>
+        <label>
+          Expiry Date
+          <input type="text" placeholder="MM/YY" required>
+        </label>
+        <label>
+          CVV
+          <input type="text" placeholder="123" required>
+        </label>
+      </form>
+      <aside class="card order-preview">
+        <h2>Order Summary</h2>
+        <div class="summary-row"><span>Phone XL</span><span>₹14,499</span></div>
+        <div class="summary-row"><span>Smart Speaker</span><span>₹4,598</span></div>
+        <div class="summary-row"><span>Shipping</span><span>₹199</span></div>
+        <div class="summary-row total"><span>Total</span><span>₹19,296</span></div>
+        <a href="order-success.html" class="button full-width">Place Order</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>G-Mart</h3>
+        <p>Modern HTML/CSS e-commerce experience.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 G-Mart. Built with HTML & CSS only.</p>
+  </footer>
+</body>
+</html>

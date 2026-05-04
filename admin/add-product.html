@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G-Mart | Add Product</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">G-Mart Admin</div>
+      <nav class="sidebar-nav">
+        <a href="dashboard-admin.html" class="sidebar-link"><i class="fa-solid fa-gauge-high"></i>Dashboard</a>
+        <a href="add-product.html" class="sidebar-link active"><i class="fa-solid fa-plus"></i>Add Product</a>
+        <a href="manage-products.html" class="sidebar-link"><i class="fa-solid fa-boxes-stacked"></i>Manage Products</a>
+        <a href="orders.html" class="sidebar-link"><i class="fa-solid fa-receipt"></i>Orders</a>
+        <a href="users.html" class="sidebar-link"><i class="fa-solid fa-users"></i>Users</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-header">
+        <h1>Add New Product</h1>
+        <p>Provide product details for listing.</p>
+      </header>
+      <section class="admin-section">
+        <form class="card admin-form">
+          <label>
+            Product Name
+            <input type="text" placeholder="Example: Wireless Headphones" required>
+          </label>
+          <label>
+            Category
+            <input type="text" placeholder="Audio, Electronics, Fashion" required>
+          </label>
+          <label>
+            Price
+            <input type="text" placeholder="₹0.00" required>
+          </label>
+          <label>
+            Description
+            <textarea placeholder="Enter product description" rows="5" required></textarea>
+          </label>
+          <label>
+            Image URL
+            <input type="text" placeholder="https://example.com/image.jpg" required>
+          </label>
+          <button class="button">Add Product</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

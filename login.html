@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G-Mart | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">G-Mart</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="button button-outline">Login</a>
+        <a href="admin/admin-login.html" class="button button-secondary">Admin</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <section class="container auth-card">
+      <h1>Login to G-Mart</h1>
+      <p>Access your user dashboard and order history.</p>
+      <form class="form-card">
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Password
+          <input type="password" placeholder="Enter password" required>
+        </label>
+        <button class="button">Login</button>
+      </form>
+      <p class="auth-footer">Don't have an account? <a href="register.html">Register now</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer footer-minor">
+    <p>© 2026 G-Mart. Built with HTML & CSS only.</p>
+  </footer>
+</body>
+</html>
